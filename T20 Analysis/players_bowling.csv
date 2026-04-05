@@ -1,0 +1,40 @@
+player_id,player_name,team,match_id,match_date,opponent,venue,overs_bowled,maidens,runs_conceded,wickets,economy_rate,bowling_average,dot_balls,wides,no_balls,best_figures_in_tournament,pre_tournament_t20i_wickets,post_tournament_t20i_wickets,pre_tournament_economy,post_tournament_economy
+B001,Jasprit Bumrah,India,M001,2026-02-15,Pakistan,Nassau County,4,0,22,2,5.50,11.00,14,1,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M007,2026-02-18,Ireland,Nassau County,3,1,14,3,4.67,4.67,14,0,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M015,2026-02-22,Australia,Bridgetown,4,0,28,1,7.00,28.00,12,2,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M020,2026-02-24,Bangladesh,Nassau County,4,1,18,3,4.50,6.00,16,0,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M025,2026-02-27,West Indies,Bridgetown,4,0,24,2,6.00,12.00,13,1,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M029,2026-03-01,South Africa,Bridgetown,4,0,30,2,7.50,15.00,11,1,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M035,2026-03-04,England,Darren Sammy,4,0,26,2,6.50,13.00,13,0,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M037,2026-03-06,Pakistan,Bridgetown,4,0,20,3,5.00,6.67,15,1,0,3/18,145,162,6.12,6.08
+B001,Jasprit Bumrah,India,M039,2026-03-09,South Africa,Bridgetown,4,0,25,2,6.25,12.50,13,0,0,3/18,145,162,6.12,6.08
+B002,Rashid Khan,Afghanistan,M005,2026-02-17,Sri Lanka,Gros Islet,4,1,18,3,4.50,6.00,16,0,0,4/14,336,359,6.05,5.98
+B002,Rashid Khan,Afghanistan,M017,2026-02-23,England,Tarouba,4,0,22,3,5.50,7.33,14,1,0,4/14,336,359,6.05,5.98
+B002,Rashid Khan,Afghanistan,M028,2026-02-28,New Zealand,Tarouba,4,1,14,4,3.50,3.50,18,0,0,4/14,336,359,6.05,5.98
+B002,Rashid Khan,Afghanistan,M030,2026-03-01,Australia,Nassau County,4,0,28,1,7.00,28.00,12,1,0,4/14,336,359,6.05,5.98
+B002,Rashid Khan,Afghanistan,M036,2026-03-04,South Africa,Sabina Park,4,0,26,2,6.50,13.00,13,0,0,4/14,336,359,6.05,5.98
+B003,Kagiso Rabada,South Africa,M003,2026-02-16,Bangladesh,Bridgetown,4,0,24,3,6.00,8.00,13,1,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M006,2026-02-17,Netherlands,Tarouba,4,1,17,4,4.25,4.25,16,0,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M014,2026-02-21,Sri Lanka,Nassau County,4,0,22,2,5.50,11.00,14,0,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M021,2026-02-25,New Zealand,Bridgetown,4,0,28,1,7.00,28.00,12,1,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M026,2026-02-27,Australia,Nassau County,4,1,20,3,5.00,6.67,15,0,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M029,2026-03-01,India,Bridgetown,4,0,32,1,8.00,32.00,10,1,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M032,2026-03-02,New Zealand,Sabina Park,4,0,26,2,6.50,13.00,13,0,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M036,2026-03-04,Afghanistan,Sabina Park,4,0,20,3,5.00,6.67,15,0,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M038,2026-03-07,Australia,Nassau County,4,0,24,2,6.00,12.00,13,0,0,4/17,143,162,7.44,7.38
+B003,Kagiso Rabada,South Africa,M039,2026-03-09,India,Bridgetown,4,0,30,2,7.50,15.00,11,1,0,4/17,143,162,7.44,7.38
+B004,Mitchell Starc,Australia,M002,2026-02-15,England,Lauderhill,4,0,28,3,7.00,9.33,12,1,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M009,2026-02-19,Scotland,Bridgetown,4,1,18,3,4.50,6.00,16,0,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M015,2026-02-22,India,Bridgetown,4,0,34,1,8.50,34.00,10,2,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M019,2026-02-24,Netherlands,Kingstown,4,1,16,4,4.00,4.00,18,0,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M026,2026-02-27,South Africa,Nassau County,4,0,30,1,7.50,30.00,11,1,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M030,2026-03-01,Afghanistan,Nassau County,4,0,22,2,5.50,11.00,14,0,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M034,2026-03-03,New Zealand,Nassau County,4,0,26,2,6.50,13.00,13,0,0,4/22,114,132,7.88,7.82
+B004,Mitchell Starc,Australia,M038,2026-03-07,South Africa,Nassau County,4,0,24,2,6.00,12.00,13,0,0,4/22,114,132,7.88,7.82
+B005,Shaheen Afridi,Pakistan,M001,2026-02-15,India,Nassau County,4,0,30,1,7.50,30.00,11,1,0,3/20,121,139,7.92,7.88
+B005,Shaheen Afridi,Pakistan,M008,2026-02-18,Canada,Arnos Vale,4,1,16,3,4.00,5.33,17,0,0,3/20,121,139,7.92,7.88
+B005,Shaheen Afridi,Pakistan,M016,2026-02-25,New Zealand,Sabina Park,4,0,24,2,6.00,12.00,14,0,0,3/20,121,139,7.92,7.88
+B005,Shaheen Afridi,Pakistan,M022,2026-02-25,Sri Lanka,Sabina Park,4,0,20,3,5.00,6.67,15,0,0,3/20,121,139,7.92,7.88
+B005,Shaheen Afridi,Pakistan,M027,2026-02-28,England,Sabina Park,4,0,28,2,7.00,14.00,12,1,0,3/20,121,139,7.92,7.88
+B005,Shaheen Afridi,Pakistan,M033,2026-03-03,West Indies,Bridgetown,4,0,20,3,5.00,6.67,15,0,0,3/20,121,139,7.92,7.88
+B005,Shaheen Afridi,Pakistan,M037,2026-03-06,India,Bridgetown,4,0,26,2,6.50,13.00,13,0,0,3/20,121,139,7.92,7.88

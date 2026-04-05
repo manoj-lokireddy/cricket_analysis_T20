@@ -1,0 +1,83 @@
+player_id,player_name,team,match_id,match_date,opponent,venue,innings,runs_scored,balls_faced,fours,sixes,strike_rate,dismissal_type,bowling_style_faced,position,not_out,pre_tournament_t20i_runs,post_tournament_t20i_runs,pre_tournament_t20i_matches,pre_tournament_strike_rate,post_tournament_strike_rate
+P001,Rohit Sharma,India,M007,2026-02-18,Ireland,Nassau County,1,92,54,8,7,170.37,caught,Pace,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M015,2026-02-22,Australia,Kensington Oval,2,28,19,3,1,147.37,caught,Pace,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M020,2026-02-24,Bangladesh,Nassau County,1,44,29,4,2,151.72,lbw,Spin,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M025,2026-02-27,West Indies,Kensington Oval,1,33,22,2,2,150.00,bowled,Pace,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M029,2026-03-01,South Africa,Kensington Oval,2,58,38,5,3,152.63,not out,Pace,1,Y,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M031,2026-03-02,England,Darren Sammy,1,83,51,8,4,162.75,caught,Pace,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M035,2026-03-04,England,Darren Sammy,1,83,50,7,5,166.00,caught,Spin,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M037,2026-03-06,Pakistan,Kensington Oval,1,51,34,4,3,150.00,caught,Spin,1,N,4286,4378,158,139.82,140.21
+P001,Rohit Sharma,India,M039,2026-03-09,South Africa,Kensington Oval,2,22,16,2,1,137.50,run out,,1,N,4286,4378,158,139.82,140.21
+P002,Virat Kohli,India,M001,2026-02-15,Pakistan,Nassau County,1,48,37,4,2,129.73,caught,Spin,3,N,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M007,2026-02-18,Ireland,Nassau County,1,41,29,3,2,141.38,caught,Pace,3,N,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M015,2026-02-22,Australia,Kensington Oval,2,82,56,7,3,146.43,not out,Pace,3,Y,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M020,2026-02-24,Bangladesh,Nassau County,1,56,40,5,2,140.00,caught,Spin,3,N,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M025,2026-02-27,West Indies,Kensington Oval,1,37,28,3,1,132.14,bowled,Pace,3,N,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M029,2026-03-01,South Africa,Kensington Oval,2,89,63,8,3,141.27,not out,Pace,3,Y,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M035,2026-03-04,England,Darren Sammy,1,62,45,5,2,137.78,run out,,3,N,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M037,2026-03-06,Pakistan,Kensington Oval,1,44,33,4,1,133.33,caught,Pace,3,N,4188,4312,122,138.92,139.45
+P002,Virat Kohli,India,M039,2026-03-09,South Africa,Kensington Oval,2,76,54,7,2,140.74,not out,Pace,3,Y,4188,4312,122,138.92,139.45
+P003,Suryakumar Yadav,India,M001,2026-02-15,Pakistan,Nassau County,1,76,42,6,5,180.95,caught,Pace,4,N,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M007,2026-02-18,Ireland,Nassau County,1,38,22,3,2,172.73,not out,Pace,4,Y,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M015,2026-02-22,Australia,Kensington Oval,2,29,17,2,2,170.59,caught,Pace,4,N,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M020,2026-02-24,Bangladesh,Nassau County,1,44,26,3,3,169.23,bowled,Spin,4,N,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M025,2026-02-27,West Indies,Kensington Oval,1,82,47,6,6,174.47,caught,Pace,4,N,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M029,2026-03-01,South Africa,Kensington Oval,2,31,19,2,2,163.16,caught,Spin,4,N,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M035,2026-03-04,England,Darren Sammy,1,47,28,3,3,167.86,caught,Pace,4,N,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M037,2026-03-06,Pakistan,Kensington Oval,1,91,51,7,7,178.43,not out,Spin,4,Y,3428,3570,107,166.32,167.08
+P003,Suryakumar Yadav,India,M039,2026-03-09,South Africa,Kensington Oval,2,35,21,2,2,166.67,caught,Pace,4,N,3428,3570,107,166.32,167.08
+P004,Babar Azam,Pakistan,M001,2026-02-15,India,Nassau County,2,68,52,6,2,130.77,caught,Pace,1,N,3985,4123,121,131.22,131.88
+P004,Babar Azam,Pakistan,M008,2026-02-18,Canada,Arnos Vale,1,84,60,7,3,140.00,not out,Pace,1,Y,3985,4123,121,131.22,131.88
+P004,Babar Azam,Pakistan,M016,2026-02-25,New Zealand,Sabina Park,1,79,58,6,3,136.21,caught,Spin,1,N,3985,4123,121,131.22,131.88
+P004,Babar Azam,Pakistan,M022,2026-02-25,Sri Lanka,Sabina Park,1,78,57,6,3,136.84,caught,Pace,1,N,3985,4123,121,131.22,131.88
+P004,Babar Azam,Pakistan,M027,2026-02-28,England,Sabina Park,2,86,62,7,3,138.71,not out,Spin,1,Y,3985,4123,121,131.22,131.88
+P004,Babar Azam,Pakistan,M033,2026-03-03,West Indies,Kensington Oval,1,81,59,7,3,137.29,caught,Pace,1,N,3985,4123,121,131.22,131.88
+P004,Babar Azam,Pakistan,M037,2026-03-06,India,Kensington Oval,2,85,63,7,4,134.92,caught,Spin,1,N,3985,4123,121,131.22,131.88
+P005,Mohammad Rizwan,Pakistan,M001,2026-02-15,India,Nassau County,2,32,24,3,1,133.33,lbw,Pace,2,N,2876,2993,101,130.45,131.12
+P005,Mohammad Rizwan,Pakistan,M008,2026-02-18,Canada,Arnos Vale,1,84,55,8,4,152.73,caught,Pace,2,N,2876,2993,101,130.45,131.12
+P005,Mohammad Rizwan,Pakistan,M022,2026-02-25,Sri Lanka,Sabina Park,1,78,52,7,3,150.00,not out,Pace,2,Y,2876,2993,101,130.45,131.12
+P005,Mohammad Rizwan,Pakistan,M027,2026-02-28,England,Sabina Park,1,41,30,4,1,136.67,caught,Pace,2,N,2876,2993,101,130.45,131.12
+P005,Mohammad Rizwan,Pakistan,M033,2026-03-03,West Indies,Kensington Oval,1,81,55,7,4,147.27,not out,Pace,2,Y,2876,2993,101,130.45,131.12
+P005,Mohammad Rizwan,Pakistan,M037,2026-03-06,India,Kensington Oval,2,55,39,5,2,141.03,caught,Pace,2,N,2876,2993,101,130.45,131.12
+P006,Jos Buttler,England,M002,2026-02-15,Australia,Lauderhill,1,62,44,5,3,140.91,caught,Pace,1,N,3122,3245,117,141.88,142.32
+P006,Jos Buttler,England,M011,2026-02-20,Namibia,Lauderhill,1,101,58,9,7,174.14,caught,Pace,1,N,3122,3245,117,141.88,142.32
+P006,Jos Buttler,England,M024,2026-02-26,Nepal,Darren Sammy,1,54,38,5,2,142.11,caught,Spin,1,N,3122,3245,117,141.88,142.32
+P006,Jos Buttler,England,M027,2026-02-28,Pakistan,Sabina Park,1,72,51,6,3,141.18,caught,Pace,1,N,3122,3245,117,141.88,142.32
+P006,Jos Buttler,England,M031,2026-03-02,West Indies,Darren Sammy,2,44,32,4,2,137.50,caught,Pace,1,N,3122,3245,117,141.88,142.32
+P006,Jos Buttler,England,M035,2026-03-04,India,Darren Sammy,2,79,56,7,3,141.07,caught,Spin,1,N,3122,3245,117,141.88,142.32
+P007,Quinton de Kock,South Africa,M003,2026-02-16,Bangladesh,Bridgetown,1,81,52,7,5,155.77,caught,Pace,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M006,2026-02-17,Netherlands,Tarouba,1,53,34,5,3,155.88,run out,,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M014,2026-02-21,Sri Lanka,Nassau County,1,73,47,6,4,155.32,caught,Spin,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M021,2026-02-25,New Zealand,Bridgetown,1,46,31,4,2,148.39,caught,Pace,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M026,2026-02-27,Australia,Nassau County,2,74,49,6,4,151.02,not out,Pace,1,Y,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M029,2026-03-01,India,Bridgetown,1,80,53,7,4,150.94,caught,Pace,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M032,2026-03-02,New Zealand,Sabina Park,1,36,25,3,1,144.00,caught,Spin,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M036,2026-03-04,Afghanistan,Sabina Park,1,69,46,6,3,150.00,caught,Spin,1,N,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M038,2026-03-07,Australia,Nassau County,2,48,32,4,2,150.00,not out,Pace,1,Y,2864,2984,98,148.22,148.89
+P007,Quinton de Kock,South Africa,M039,2026-03-09,India,Bridgetown,1,71,48,6,3,147.92,caught,Spin,1,N,2864,2984,98,148.22,148.89
+P008,Nicholas Pooran,West Indies,M004,2026-02-16,New Zealand,Sabina Park,1,63,38,5,4,165.79,caught,Pace,3,N,2156,2267,88,162.44,163.12
+P008,Nicholas Pooran,West Indies,M013,2026-02-21,Uganda,Darren Sammy,1,49,28,3,4,175.00,caught,Spin,3,N,2156,2267,88,162.44,163.12
+P008,Nicholas Pooran,West Indies,M018,2026-02-23,Ireland,Darren Sammy,1,46,27,3,3,170.37,caught,Pace,3,N,2156,2267,88,162.44,163.12
+P008,Nicholas Pooran,West Indies,M023,2026-02-26,Scotland,Tarouba,1,38,23,3,2,165.22,not out,Pace,3,Y,2156,2267,88,162.44,163.12
+P008,Nicholas Pooran,West Indies,M025,2026-02-27,India,Bridgetown,2,79,48,6,5,164.58,caught,Spin,3,N,2156,2267,88,162.44,163.12
+P008,Nicholas Pooran,West Indies,M031,2026-03-02,England,Darren Sammy,1,61,37,5,4,164.86,caught,Pace,3,N,2156,2267,88,162.44,163.12
+P008,Nicholas Pooran,West Indies,M033,2026-03-03,Pakistan,Bridgetown,2,71,43,5,5,165.12,caught,Pace,3,N,2156,2267,88,162.44,163.12
+P009,Travis Head,Australia,M009,2026-02-19,Scotland,Bridgetown,1,74,42,6,4,176.19,caught,Spin,1,N,1886,1987,62,169.88,170.55
+P009,Travis Head,Australia,M015,2026-02-22,India,Bridgetown,1,68,39,5,4,174.36,caught,Spin,1,N,1886,1987,62,169.88,170.55
+P009,Travis Head,Australia,M019,2026-02-24,Netherlands,Kingstown,1,55,33,4,3,166.67,not out,Pace,1,Y,1886,1987,62,169.88,170.55
+P009,Travis Head,Australia,M026,2026-02-27,South Africa,Nassau County,1,58,35,5,3,165.71,caught,Pace,1,N,1886,1987,62,169.88,170.55
+P009,Travis Head,Australia,M030,2026-03-01,Afghanistan,Nassau County,1,77,45,6,5,171.11,caught,Spin,1,N,1886,1987,62,169.88,170.55
+P009,Travis Head,Australia,M034,2026-03-03,New Zealand,Nassau County,1,82,48,7,5,170.83,caught,Pace,1,N,1886,1987,62,169.88,170.55
+P009,Travis Head,Australia,M038,2026-03-07,South Africa,Nassau County,1,48,29,4,2,165.52,caught,Pace,1,N,1886,1987,62,169.88,170.55
+P010,Rashid Khan,Afghanistan,M005,2026-02-17,Sri Lanka,Gros Islet,2,28,16,3,2,175.00,not out,Pace,8,Y,618,694,92,148.92,149.88
+P010,Rashid Khan,Afghanistan,M017,2026-02-23,England,Tarouba,2,36,21,3,3,171.43,not out,Pace,8,Y,618,694,92,148.92,149.88
+P010,Rashid Khan,Afghanistan,M028,2026-02-28,New Zealand,Tarouba,2,29,17,2,2,170.59,not out,Pace,8,Y,618,694,92,148.92,149.88
+P010,Rashid Khan,Afghanistan,M030,2026-03-01,Australia,Nassau County,2,22,14,2,1,157.14,caught,Pace,8,N,618,694,92,148.92,149.88
+P010,Rashid Khan,Afghanistan,M036,2026-03-04,South Africa,Sabina Park,2,45,27,4,3,166.67,not out,Pace,8,Y,618,694,92,148.92,149.88
+P011,Kane Williamson,New Zealand,M004,2026-02-16,West Indies,Sabina Park,2,42,33,4,1,127.27,caught,Pace,3,N,3456,3523,118,130.22,130.55
+P011,Kane Williamson,New Zealand,M010,2026-02-19,Nepal,Sabina Park,1,55,43,5,2,127.91,caught,Spin,3,N,3456,3523,118,130.22,130.55
+P011,Kane Williamson,New Zealand,M016,2026-02-25,Pakistan,Sabina Park,1,61,47,5,2,129.79,caught,Spin,3,N,3456,3523,118,130.22,130.55
+P011,Kane Williamson,New Zealand,M021,2026-02-25,South Africa,Bridgetown,1,71,55,6,2,129.09,caught,Spin,3,N,3456,3523,118,130.22,130.55
+P011,Kane Williamson,New Zealand,M028,2026-02-28,Afghanistan,Tarouba,2,65,51,5,2,127.45,caught,Spin,3,N,3456,3523,118,130.22,130.55
+P011,Kane Williamson,New Zealand,M032,2026-03-02,South Africa,Sabina Park,1,44,35,4,1,125.71,caught,Pace,3,N,3456,3523,118,130.22,130.55
+P011,Kane Williamson,New Zealand,M034,2026-03-03,Australia,Nassau County,2,66,52,6,2,126.92,caught,Pace,3,N,3456,3523,118,130.22,130.55

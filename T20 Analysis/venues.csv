@@ -1,0 +1,8 @@
+venue_name,city,country,capacity,matches_hosted,pitch_type,avg_first_innings_score,avg_second_innings_score,highest_score_at_venue,lowest_score_at_venue,dew_factor,day_or_day_night
+Nassau County International Cricket Stadium,New York,USA,34000,6,Batting friendly,185,178,218,124,Low,Day Night
+Central Broward Regional Park Stadium Turf Ground,Lauderhill,USA,20000,3,Pace friendly,172,164,220,123,Medium,Day Night
+Kensington Oval,Bridgetown,Barbados,28000,9,Balanced,183,176,196,162,High,Day Night
+Sabina Park,Kingston,Jamaica,20000,6,Pace friendly,175,168,189,110,Medium,Day Night
+Darren Sammy National Cricket Stadium,Gros Islet,Saint Lucia,15000,5,Batting friendly,188,181,225,112,High,Day Night
+Brian Lara Cricket Academy,Tarouba,Trinidad,15000,5,Balanced,179,172,196,112,High,Day Night
+Arnos Vale Ground,Kingstown,Saint Vincent,18000,2,Spin friendly,176,169,196,120,Medium,Day Night
